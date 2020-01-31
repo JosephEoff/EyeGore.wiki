@@ -29,7 +29,7 @@ Ideally, once Python is installed, you simply open a terminal window (also calle
 
 Installing PyQt5 will also install Qt5.
 
-- [PySerial](https://pypi.org/project/quantiphy/)
+- [PySerial](https://pypi.org/project/pyserial/)
 
 `pip install pyserial`
 
