@@ -4,7 +4,7 @@ The camera I use is a Logitech C270 that I removed from its housing.  This [blog
 
 I sealed the camera in heat shrink tubing, then mounted it to an old pair of eyeglasses.  I removed the lens from the frame, then taped the C270 across the left eye opening.  It is positioned so that the camera is just below the pupil of my left eye - I can see over the camera, and the camera sees almost exactly what I see.
 
-The software should work with just about any standard webcam - or with "video microscopes" that use camera connected to a PC via USB.  The video microscopes are nothing more than fancy webcams.
+The software should work with just about any standard webcam - or with "video microscopes" that use a camera connected to a PC via USB.  The video microscopes are nothing more than fancy webcams, and should follow the webcam standards well enough.
 
 Cameras I have tested that are know to work:
 
