@@ -6,7 +6,7 @@ I sealed the camera in heat shrink tubing, then mounted it to an old pair of eye
 
 The software should work with just about any standard webcam - or with "video microscopes" that use a camera connected to a PC via USB.  The video microscopes are nothing more than fancy webcams, and should follow the webcam standards well enough.
 
-Cameras I have tested that are know to work:
+Cameras I have tested that are known to work:
 
 |Camera|Linux|Windows|
 |------|-----|-------|
