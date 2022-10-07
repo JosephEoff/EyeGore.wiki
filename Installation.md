@@ -1,6 +1,6 @@
-There is (as of 31 January 2019) no installer for the EyeGore webcam software.  You will have to install its dependencies by hand.  
+There is a [binary release of the EyeGore software available.](https://github.com/JosephEoff/EyeGore/releases)  Download the EyeGore.exe file for Windows, the EyeGore file for Linux, and the EyeGore.zip file for MacOS.
 
-If you would like to have an installer made or would like to help make an installer, please add a comment to the [existing issue on the EyeGore webcam Github page.](https://github.com/JosephEoff/EyeGore/issues/1)
+You may alternatively install EyeGore by hand.  The following instructions should work on any computer (Windows, Linux, MacOS.)
 
 ### Required software:
 
